@@ -1,0 +1,15 @@
+{
+  "working_csv": "/Users/ziyin/Workspace/MyLabs/labs2025s2/capstone/code/USYD-25S2-Capstone-CS62-2/evaluation/human_label/test_results_gemini25flash.labeled.csv",
+  "row": 2,
+  "result_cols": {
+    "cn": "gemini25flash_result_cn",
+    "en": "gemini25flash_result_en",
+    "mix": "gemini25flash_result_mix"
+  },
+  "label_cols": {
+    "cn": "gemini25flash_result_cn_label",
+    "en": "gemini25flash_result_en_label",
+    "mix": "gemini25flash_result_mix_label"
+  },
+  "model_name": "gemini25flash"
+}

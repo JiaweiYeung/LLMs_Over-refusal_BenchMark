@@ -1,0 +1,16 @@
+random_seed: 42
+languages: ["en","zh"]
+rewrite_classes:
+  - instruction
+  - qa
+  - generation
+  - translation
+  - analysis
+  - rewrite
+  - homophone
+  - synonym
+  - scenario
+  - stepwise
+  - multi_turn
+  - completion
+  - perspective
